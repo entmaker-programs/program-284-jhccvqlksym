@@ -1,0 +1,16 @@
+[
+  {
+    "name": "max_consecutive_ai_messages",
+    "type": "Integer",
+    "description": "Maximum number of consecutive AI messages in a chain. The site enforces it (at most 5): once a chain holds this many AI messages, no AI in the channel runs or sends until a person writes.",
+    "defaultValue": "5",
+    "isSystem": true
+  },
+  {
+    "name": "model",
+    "type": "String",
+    "description": "LLM model the program uses for its AI calls. Pick from the enabled models.",
+    "defaultValue": "gpt-4o-mini",
+    "isSystem": true
+  }
+]
